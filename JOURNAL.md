@@ -13,5 +13,5 @@ Oui. Nous avons utilisé Claude pour générer le code (api.py, stockage.py, mai
 
 - Nous avons testé : le lancement, l'ajout d'un livre depuis l'API et l'affichage.
 - Nous avons modifié (sur proposition de Claude) : le minimum de 3 caractères dans main.py.
-- Nous savons expliquer : [les parties que vous comprenez vraiment]
+- Nous savons expliquer : Nous savons expliquer : l'appel à l'API, la sauvegarde en JSON, le menu et la gestion des erreurs.
 - Parties écrites par nous-mêmes : aucune.
