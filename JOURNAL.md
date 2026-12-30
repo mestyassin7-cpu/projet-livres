@@ -1,6 +1,6 @@
 # Journal
 
-- Répartition : yassine.mestiri : api.py · bilel fkih : stockage.py · bechir sfar : main.py, README, journal
+- Répartition : yassine.mestiri : api.py · bilel fkih: stockage.py · bechir sfar : main.py, README, journal
 - Difficulté 1 : git add ne trouvait pas api.py, car le projet était dans un sous-dossier → nous sommes entrés dans le bon dossier avec cd.
 - Difficulté 2 : une recherche d'un seul caractère affichait « Pas de réseau » → nous demandons maintenant au moins 3 caractères.
 - Choix techniques : 3 fichiers, un par rôle ; JSON car il garde directement une liste de dictionnaires.
