@@ -11,9 +11,9 @@ Afficher (avec total), ajouter (recherche en ligne), rechercher, supprimer, quit
 ## Fichiers
 | Fichier | Rôle | Membre |
 |---|---|---|
-| api.py | accès à l'API | Nom 1 |
-| stockage.py | fichier JSON et recherche | Nom 2 |
-| main.py | menu et saisies | Nom 3 |
+| api.py | accès à l'API | yassin  |
+| stockage.py | fichier JSON et recherche | bechir |
+| main.py | menu et saisies | bilel |
 
 ## Erreurs gérées
 Pas de réseau, livre introuvable, saisie invalide, doublon, fichier abîmé ou non inscriptible.
